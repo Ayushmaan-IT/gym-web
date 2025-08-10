@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Admin Dashboard - Fighters Fitness</title>
+    <script type="module" src="admin.js"></script>
+    <style>
+      body {
+        background: #111;
+        color: #fff;
+        font-family: Arial, sans-serif;
+        padding: 2rem;
+      }
+      h1 {
+        color: #fd5d5d;
+      }
+      table {
+        width: 100%;
+        margin-top: 20px;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid #444;
+        padding: 10px;
+        text-align: left;
+      }
+      th {
+        background-color: #222;
+      }
+      .stats {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 20px;
+      }
+      .card {
+        background: #222;
+        padding: 1rem;
+        border-radius: 8px;
+        box-shadow: 0 0 10px #fd5d5d88;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Admin Dashboard</h1>
+    <div class="stats">
+      <div class="card">Total Members: <span id="total">0</span></div>
+      <div class="card">Active: <span id="active">0</span></div>
+      <div class="card">Fees Paid: <span id="paid">0</span></div>
+      <div class="card">Fees Pending: <span id="pending">0</span></div>
+    </div>
+
+    <h2>All Members</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Plan</th>
+          <th>Start Date</th>
+          <th>Fees Paid</th>
+          <th>Active</th>
+        </tr>
+      </thead>
+      <tbody id="member-table">
+        <!-- Filled by JS -->
+      </tbody>
+    </table>
+  </body>
+</html>

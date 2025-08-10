@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <title>Admin Members - Fighters Fitness</title>
+  </head>
+  <body>
+    <!-- Admin Banner -->
+    <div
+      id="admin-banner"
+      style="
+        background: #fd5d5d;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      "
+    >
+      👨‍💼 You are logged in as Admin. Use the dashboard below to manage members.
+    </div>
+
+    <!-- Header / Navbar (Same as index.html) -->
+    <header>
+      <a href="#home" class="logo">Fighters <span>Fitness</span></a>
+      <div class="bx bx-menu" id="menu-icon"></div>
+      <ul class="navbar">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="index.html#plans">Pricing</a></li>
+        <li><a href="index.html#review">Review</a></li>
+        <li><a href="index.html#receipts">Receipts</a></li>
+      </ul>
+
+      <div class="top-btn">
+        <a href="auth.html" class="nav-btn" id="join-btn" style="display: none"
+          >Join Us</a
+        >
+
+        <a href="#" class="nav-btn" id="logout-btn" onclick="logoutAdmin()"
+          >Logout</a
+        >
+      </div>
+    </header>
+
+    <!-- Admin Panel Section -->
+    <section class="admin-panel" style="padding: 2rem">
+      <!-- Sticky Header -->
+      <div class="admin-header">
+        <h1 data-aos="fade-down">Admin Dashboard</h1>
+        <div class="admin-info" data-aos="fade-left">
+          <img
+            src="assets/Screenshot_6-7-2025_151016_www.bing.com.jpeg"
+            width="50"
+            style="border-radius: 50%"
+            alt="Admin Avatar"
+          />
+          <span style="margin-left: 10px; font-weight: bold"
+            >Fighters Admin</span
+          >
+        </div>
+      </div>
+
+      <!-- Back Button -->
+      <div style="margin: 1rem 0" data-aos="zoom-in">
+        <a href="index.html" class="btn">← Back to Home</a>
+      </div>
+
+      <!-- Search Bar -->
+      <div id="search-bar" data-aos="fade-up">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search by name or email"
+        />
+      </div>
+
+      <!-- Filter Buttons -->
+      <div id="filter-buttons" data-aos="fade-up">
+        <button onclick="filterMembers('all')">All</button>
+        <button onclick="filterMembers('active')">Active</button>
+        <button onclick="filterMembers('paid')">Paid</button>
+        <button onclick="filterMembers('pending')">Pending</button>
+      </div>
+
+      <!-- Overview Stats -->
+      <div id="admin-overview" data-aos="fade-up">
+        <div><strong>Total Members:</strong> <span id="total">0</span></div>
+        <div><strong>Active:</strong> <span id="active">0</span></div>
+        <div><strong>Paid:</strong> <span id="paid">0</span></div>
+        <div><strong>Pending:</strong> <span id="pending">0</span></div>
+      </div>
+
+      <!-- Members Table -->
+      <div id="admin-members-table" data-aos="fade-up">
+        <h3>Members List</h3>
+        <!-- Table gets filled via JS -->
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="social">
+        <a href="#"><i class="bx bxl-facebook-circle"></i></a>
+        <a href="#"><i class="bx bxl-instagram"></i></a>
+        <a href="#"><i class="bx bxl-linkedin-square"></i></a>
+      </div>
+      <p class="copyright">
+        &copy; Fighters Fitness 2025 - All Rights Reserved
+      </p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({ offset: 300, duration: 1200 });
+    </script>
+    <script type="module" src="members.js"></script>
+  </body>
+</html>
