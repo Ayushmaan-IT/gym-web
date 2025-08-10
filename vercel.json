@@ -1,20 +1,14 @@
 {
   "version": 2,
   "builds": [
-    {
-      "src": "*.html",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "assets/**",
-      "use": "@vercel/static"
-    }
+    { "src": "*.html", "use": "@vercel/static" },
+    { "src": "assets/**", "use": "@vercel/static" }
   ],
   "routes": [
+    { "src": "/", "dest": "/auth.html" },
+    { "src": "/auth", "dest": "/auth.html" },
     { "src": "/index", "dest": "/index.html" },
     { "src": "/admin", "dest": "/admin.html" },
-    { "src": "/auth", "dest": "/auth.html" },
-    { "src": "/members", "dest": "/members.html" },
-    { "src": "/", "dest": "/index.html" }
+    { "src": "/members", "dest": "/members.html" }
   ]
 }
